@@ -175,6 +175,7 @@ gh pr create --base "$DEFAULT" --title "…" --body-file "$WORK/pr-body.md" \
   --attach "$WORK/evidence/flow.webm"
 ```
 
+- Add `--draft` when gate 8 applies or a gate is blocked.
 - In the body: `![Start screen](<same path as passed to --attach>)`.
 - Alt text goes after `#` on images; quote the argument so the shell keeps it.
 - Put a video reference alone on its own line so it becomes a player.
@@ -224,8 +225,8 @@ curl --silent --request POST --header "PRIVATE-TOKEN: $GITLAB_TOKEN" \
 ```
 
 The response has a `markdown` field ready to paste. Create the MR with
-`glab mr create --description "$(cat "$WORK/pr-body.md")"`. GitLab plays
-uploaded video inline.
+`glab mr create --description "$(cat "$WORK/pr-body.md")"`, plus `--draft` when
+gate 8 applies or a gate is blocked. GitLab plays uploaded video inline.
 
 ## Attaching: Bitbucket and others
 

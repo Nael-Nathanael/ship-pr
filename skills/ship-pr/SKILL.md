@@ -57,7 +57,7 @@ something a person can inspect.
 | 5 | Build | Code and tests, driven from a visible task checklist |
 | 6 | Prove | Checks pass, plan cross-checked, app walked through, evidence captured |
 | 7 | Publish | An open PR whose description carries the evidence |
-| 8 | Contest | Light lane, and open-source projects you do not maintain: an independent review of the open PR, and the PR revised |
+| 8 | Contest | Light lane, and open-source projects you do not maintain: an independent review of the draft PR, the PR revised, then marked ready |
 
 Do not describe the work as done, finished, complete or ready until the last
 gate that applies (7, or 8 when gate 8 applies) has passed and you have
@@ -328,7 +328,8 @@ output, and confirm `git status` shows only what you intend to ship.
 Push the branch and open the PR against the default branch. Write the
 description from [references/pr-template.md](references/pr-template.md), unless
 the repo has its own template, in which case fill that in and add the evidence
-and the collapsed proof block to it.
+and the collapsed proof block to it. When gate 8 applies, open the PR as a
+draft, so nobody is asked to review it while fixes are still coming.
 
 Keep it short and plain: a few sentences on what changed for the user and why,
 then the evidence. Test results and the plan cross-check go in a collapsed
@@ -377,6 +378,12 @@ the results in the PR. Re-read the PR only if its description changed. A finding
 something only the user can decide goes to the user before you act on it.
 
 Run one round, and a second only when the fixes changed the design.
+
+Whoever did the review, mark the PR ready (`gh pr ready`, or the forge's
+equivalent) only once every finding is settled, none is waiting on the user,
+and no gate is blocked. Otherwise leave it a draft and report it as not done.
+After marking it ready, check CI on the final commit; some workflows skip
+drafts, so name any that did not run.
 
 ## Reporting
 
