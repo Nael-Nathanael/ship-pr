@@ -75,5 +75,5 @@ Save it as received. Then for each finding:
 - **Reject**: write the reason. "The reviewer misread X, see file:line" is a
   reason. "I disagree" is not.
 
-A verdict of WRONG APPROACH goes to the user before anything changes: the PR
-stays a draft, and replacing its approach is their call.
+A verdict of WRONG APPROACH goes to the user before anything changes: do
+not mark the PR ready, and replacing its approach is their call.

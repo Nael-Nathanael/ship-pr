@@ -57,7 +57,7 @@ something a person can inspect.
 | 5 | Build | Code and tests, driven from a visible task checklist |
 | 6 | Prove | Checks pass, plan cross-checked, app walked through, evidence captured |
 | 7 | Publish | An open PR whose description carries the evidence |
-| 8 | Contest | Light lane, and open-source projects you do not maintain: an independent review of the open PR, and the PR revised |
+| 8 | Contest | Light lane, and open-source projects you do not maintain: an independent review of the draft PR, the PR revised, then marked ready |
 
 Do not describe the work as done, finished, complete or ready until the last
 gate that applies (7, or 8 when gate 8 applies) has passed and you have
@@ -377,8 +377,13 @@ after the last fix, run gate 6's check 1 once on the final code and update
 the results in the PR. Re-read the PR only if its description changed. A finding that turns on
 something only the user can decide goes to the user before you act on it.
 
-Run one round, and a second only when the fixes changed the design. Then mark
-the PR ready for review (`gh pr ready`) and confirm it is no longer a draft.
+Run one round, and a second only when the fixes changed the design.
+
+Whoever did the review, mark the PR ready (`gh pr ready`, or the forge's
+equivalent) only once every finding is settled, none is waiting on the user,
+and no gate is blocked. Otherwise leave it a draft and report it as not done.
+After marking it ready, check CI on the final commit; some workflows skip
+drafts, so name any that did not run.
 
 ## Reporting
 
