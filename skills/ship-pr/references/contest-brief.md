@@ -76,4 +76,4 @@ Save it as received. Then for each finding:
   reason. "I disagree" is not.
 
 A verdict of WRONG APPROACH goes to the user before anything changes: the PR
-is already public, and replacing its approach is their call.
+stays a draft, and replacing its approach is their call.

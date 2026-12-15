@@ -83,5 +83,11 @@ When attribution is off, for the harness or the repo, add no footer.
 
 ## Draft or ready
 
-Open as ready for review when every gate passed. Open as a draft when a gate
-is blocked, with one line at the top saying what is missing.
+- **Gate 8 applies:** open as a draft. Mark it ready (`gh pr ready`, or the
+  forge's equivalent) once gate 8 has passed.
+- **A gate is blocked:** open as a draft, or leave it one, with one line at the
+  top saying what is missing.
+- **Otherwise:** open as ready for review.
+
+If the repo or forge does not allow drafts, open as ready and run gate 8 at
+once.

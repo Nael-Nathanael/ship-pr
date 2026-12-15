@@ -328,7 +328,8 @@ output, and confirm `git status` shows only what you intend to ship.
 Push the branch and open the PR against the default branch. Write the
 description from [references/pr-template.md](references/pr-template.md), unless
 the repo has its own template, in which case fill that in and add the evidence
-and the collapsed proof block to it.
+and the collapsed proof block to it. When gate 8 applies, open the PR as a
+draft, so nobody is asked to review it while fixes are still coming.
 
 Keep it short and plain: a few sentences on what changed for the user and why,
 then the evidence. Test results and the plan cross-check go in a collapsed
@@ -376,7 +377,8 @@ after the last fix, run gate 6's check 1 once on the final code and update
 the results in the PR. Re-read the PR only if its description changed. A finding that turns on
 something only the user can decide goes to the user before you act on it.
 
-Run one round, and a second only when the fixes changed the design.
+Run one round, and a second only when the fixes changed the design. Then mark
+the PR ready for review (`gh pr ready`) and confirm it is no longer a draft.
 
 ## Reporting
 

@@ -22,7 +22,7 @@ Windsurf and Antigravity.
 | 5 | Build | Code plus unit, integration and end-to-end tests, worked from a task checklist |
 | 6 | Prove | Checks pass, result compared with the plan, app walked through in a browser |
 | 7 | Publish | Open PR with the evidence in the description |
-| 8 | Contest | Light lane, and open-source projects you do not maintain: an independent reviewer on the same model attacks the open PR; the PR is revised |
+| 8 | Contest | Light lane, and open-source projects you do not maintain: an independent reviewer on the same model attacks the draft PR; the PR is revised, then marked ready |
 
 A small, contained change in a repository you maintain takes the light lane:
 a short plan, no plan review, and its one independent review on the open PR.
